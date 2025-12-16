@@ -22,6 +22,7 @@ I'm Keila, a data analyst specializing in process automation with PowerQuery and
 ### Projects
 - Zara Sales Data Analysis | Python | [Link to project](https://github.com/keilazx/zara_sales_eda)
 - Walmart Sales Data Analysis | PowerQuery, LookerStudio |  [Link to project](https://github.com/keilazx/walmart_sales_analysis)
+- IBM HR Analytics Employee Attrition | PowerQuery, PowerBI | [Link to project](https://github.com/keilazx/ibm_hr_analytics)
 
 
 <!--
